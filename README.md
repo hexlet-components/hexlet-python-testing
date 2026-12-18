@@ -1,9 +1,19 @@
-# hexlet-python-testing
+<div align="center">
 
-[![Main CI](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/main.yml/badge.svg)](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/main.yml)
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-python-testing">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
 
----
+# Тестирование на Python
 
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=hexlet-python-testing)
+[![CI](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/main.yml/badge.svg)](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/main.yml)
+[![Check](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/hexlet-python-testing/actions/workflows/check.yml)
 
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=hexlet-python-testing).
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-python-testing), образовательного проекта.
+
+Команда `make install` устанавливает зависимости через uv. Запустите `make test`, чтобы выполнить тесты с помощью pytest.
